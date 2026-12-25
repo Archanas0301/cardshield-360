@@ -1,4 +1,4 @@
-paste the photo 
+
 # CardShield 360 — Credit Card Transaction Monitoring & Fraud Prevention
 
 **Archana Swaminathan** · Banking Operations Analyst · Chennai, India
